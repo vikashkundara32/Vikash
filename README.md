@@ -1,4 +1,3 @@
-#Create a simple Todo-List. used in internal css.
 
 <!DOCTYPE html>
 <html lang="en">
